@@ -93,6 +93,7 @@ export function Footer() {
                 { label: "Clients", href: "/clients" },
                 { label: "Research", href: "/research" },
                 { label: "Contact", href: "/contact" },
+                { label: "Career", href: "/careers" },
               ].map((link) => (
                 <li key={link.label}>
                   <Link
